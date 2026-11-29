@@ -18,3 +18,5 @@ This Python script scrapes questions from [Indiabix](https://www.indiabix.com/),
 ├── Verbal-Reasoning/      # Scraped Verbal Reasoning data
 └── aptitude/              # Scraped Aptitude data
 ```
+## Result:
+<img width="1423" height="654" alt="IMG" src="https://github.com/user-attachments/assets/0cc5115d-7829-40a2-8f28-42847a85a1d0" />
